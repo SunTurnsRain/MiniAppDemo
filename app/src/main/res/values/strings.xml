@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">hlb</string>
+    <string name="patient_text_1">Welcome</string>
+    <string name="patient_text_2">基本生命体征体征</string>
+    <string name="patient_text_3">血压</string>
+    <string name="patient_text_4">心率</string>
+    <string name="patient_text_5">体温</string>
+    <string name="patient_text_6">血糖</string>
+    <string name="patient_text_7">用药提醒</string>
+    <string name="patient_text_8">健康</string>
+    <string name="patient_text_9">医疗</string>
+    <string name="item_1">疾病</string>
+    <string name="item_2">用药提醒</string>
+    <string name="doctor1">doctor</string>
+    <string name="login_text_1">HealthHub</string>
+    <string name="login_text_2">Welcome</string>
+    <string name="login_text_3">输入账号密码</string>
+    <string name="login_text_4">用户名</string>
+    <string name="login_text_5">密码</string>
+    <string name="login_text_6">登录</string>
+    <string name="login_text_7">版本号1.0.0</string>
+    <string name="medical_text_1">返回</string>
+    <string name="medical_text_2">疾病列表</string>
+    <string name="medical_text_3">暂无疾病记录</string>
+    <string name="doctor_text_1">做出一些诊断</string>
+    <string name="doctor_text_2">选择患者</string>
+    <string name="doctor_text_3">选择需要诊断的患者</string>
+    <string name="doctor_text_4">新增/编辑疾病信息</string>
+    <string name="doctor_text_5">疾病名称 *</string>
+    <string name="doctor_text_6">请输入疾病名称</string>
+    <string name="doctor_text_7">诊断信息</string>
+    <string name="doctor_text_8">请输入诊断信息</string>
+    <string name="doctor_text_9">用药方法</string>
+    <string name="doctor_text_10">请输入用药方法</string>
+    <string name="doctor_text_11">用药提醒</string>
+    <string name="doctor_text_12">请输入用药提醒</string>
+    <string name="doctor_text_13">保存</string>
+    <string name="doctor_text_14">清空</string>
+    <string name="doctor_text_15">查看健康数据</string>
+    <string name="doctor_text_16">查看疾病列表</string>
+    <string name="doctor_text_17">返回登陆</string>
+</resources>
+
+
